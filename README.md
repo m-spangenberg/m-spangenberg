@@ -1,6 +1,6 @@
 # Hi, I'm Marthinus
 
-I've been a full-stack software developer for the last 5 or so years. Right now, I am interested in applied ML/AI systems integration to help build intelligence into real-world business infrastructure.
+I've been programming since 2012 and working as a full-stack software developer for the last 5 or so years. Right now, I am interested in applied ML/AI systems integration to help build intelligence into real-world business infrastructure.
 
 ## Experiments
 
